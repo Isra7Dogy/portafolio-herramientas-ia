@@ -4,6 +4,7 @@ import gradio as gr
 import spaces
 import torch
 from transformers import pipeline
+import os
 
 DISPOSITIVO = "cuda" if os.getenv("SPACES_ZERO_GPU") else "cpu"
 
